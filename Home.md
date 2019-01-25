@@ -30,17 +30,7 @@ DC Power Supply
 
 **Test Results**
 
-Color Code	Expected	Min	Max	Fluke	Generic
-Gray-Red-Black-Gold	82Ω±5%	77.9Ω	86.1Ω	83.6Ω	82.4Ω
-Yellow-Purple-Green-Gold	4.7MΩ±5%	4.465MΩ	4.935MΩ	4.7MΩ	4.65MΩ
-Red-Purple-Yellow-Gold	270KΩ±5%	256.5KΩ	283.5KΩ	0.25MΩ	264.8KΩ
-Brown-Red-Red-Gold	1.2KΩ±5%	1.14KΩ	1.26KΩ	1.185KΩ	1.179KΩ
-2.
-Expected	Min	Max	Fluke	Dedicated
-100µF ± 20%	80 µF	120 µF	96.1 µF	96 µF
-10µF ± 20%	8 µF	12 µF	10.75 µF	10.8 µF
-1 µF +80%, -20%	0.8 µF	1.8 µF	1.16 µF	1.25 µF
-0.01 µF ±10%	.009 µF	0.011 µF	10.2 nF	9.69 nF
+![](https://i95.photobucket.com/albums/l160/kuntry_boi06/bae305%20lab1%20snip.png)
 
 Q1: Yes, the instruments agree and are within the expected tolerances.
 
