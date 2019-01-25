@@ -18,6 +18,13 @@ Cables
 
 **Assembly Procedures**
 
+1) Use the DMM to measure resistance of resistors.
+2) Use the DMM to measure the capacitance of the capacitors.
+3) We set up DC generator as per the instructions and tested to make sure it generated the correct output.
+4) The function generator was connected to the proto board.
+5) Next the oscilloscope was used to monitor the behavior of the waves generated.
+5) Lastly, I followed the instructions to sign up for GitHub and setup my account.
+
 **Test Equipment**
 
 Multimeter (Fluke and Generic)
@@ -25,8 +32,13 @@ Oscilloscope
 Function Generator
 DC Power Supply
 
-
 **Test Procedures**
+
+To test the resistance of the resistors we put the Fluknde and generic DMM to read Ohms and held the leads to each end of the resistors.
+
+To measure capacitance we set the meters to read Farads and held the leads to each end of the capacitors leads.
+
+Next we manipulated the wave generator and with the leads connected from the oscilloscope we monitored the generated functions.
 
 **Test Results**
 
@@ -52,3 +64,7 @@ e) 0.946 V, 1.942kHz
 Q3: The generic disagreed some, due to it being less accurate.
 
 **Discussion**
+
+The fluke couldn't read capacitance very well at all. 
+We kept running into problems with faulty DMM's.
+Aside from receiving faulty results our group mostly just followed the procedure that was outlined and got the expected results.
